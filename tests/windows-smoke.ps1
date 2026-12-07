@@ -4,7 +4,7 @@ New-Item -ItemType Directory -Path $root | Out-Null
 $process = $null
 try {
   $exe = Join-Path $root 'bills-editor.exe'
-  go build -trimpath -o $exe ./cmd/bills-editor
+  go build -trimpath -buildvcs=false -o $exe ./cmd/bills-editor
   if ($LASTEXITCODE -ne 0) { throw 'Native Windows build failed' }
   & $exe --version
   $log = Join-Path $root 'stdout.txt'

@@ -55,7 +55,7 @@ jobs:
         with:
           go-version: '1.27.4'
           cache: false
-      - run: go build -trimpath -o /tmp/bills-editor ./cmd/bills-editor
+      - run: go build -trimpath -buildvcs=false -o /tmp/bills-editor ./cmd/bills-editor
       - run: npm ci --prefix tests --ignore-scripts --no-audit --no-fund
       - name: Release orchestration unit tests
         run: node --test tests/release.test.cjs

@@ -338,14 +338,24 @@ func (s *Store) replace(l Loaded, next Snapshot) error {
 	return nil
 }
 func writeReplacement(folder, name string, data []byte, replace func(string, string) error) error {
-	target := filepath.Join(folder, name)
+	if !filepath.IsLocal(name) {
+		return errors.New("target escaped selected folder")
+	}
+	// Compare resolved paths on both sides: Windows temp folders can arrive in
+	// 8.3 form, while resolving the target's parent expands that alias.
+	root, err := Canonical(folder)
+	if err != nil {
+		return err
+	}
+	target := filepath.Join(root, name)
 	parent, err := Canonical(filepath.Dir(target))
 	if err != nil {
 		return err
 	}
-	if !within(folder, parent) {
+	if !within(root, parent) {
 		return errors.New("target escaped selected folder")
 	}
+	target = filepath.Join(parent, filepath.Base(target))
 	info, err := os.Lstat(target)
 	if err != nil && !errors.Is(err, os.ErrNotExist) {
 		return err
