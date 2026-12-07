@@ -21,8 +21,9 @@ try {
   function Call-Editor($action, $body) { Invoke-RestMethod -Method Post -Uri ($origin + '/api/' + $action) -WebSession $session -Headers @{Origin=$origin} -ContentType 'application/json' -Body ($body | ConvertTo-Json -Depth 10 -Compress) }
   $null = Call-Editor 'session' @{token=$token}
   $info = Call-Editor 'info' @{}
-  $found = @(Call-Editor 'discover' @{})
-  if ($found.Count -ne 2) { throw 'Discovery failed' }
+  # Invoke-RestMethod emits a JSON array as one pipeline object; enumerate its entries.
+  $found = @(Call-Editor 'discover' @{} | Write-Output)
+  if ($found.Count -ne 2) { throw "Discovery failed: expected 2 saves, received $($found.Count)" }
   $save = Call-Editor 'load' @{id=$found[0].id}
   $originalPath = Join-Path $info.folder $save.candidate.relative
   $originalBytes = [IO.File]::ReadAllBytes($originalPath)
@@ -42,7 +43,7 @@ try {
   if ([Convert]::ToBase64String($originalBytes) -ne [Convert]::ToBase64String($restoredBytes)) { throw 'Restore was not byte-exact' }
   $null = Call-Editor 'quit' @{}
   if (-not $process.WaitForExit(10000)) { throw 'Quit did not stop the process' }
-  Write-Output 'PASS: native Windows launch, discovery, review, save, exact restore, and clean shutdown.'
+  Write-Output "PASS: launch, discovery ($($found.Count) saves), review, save, exact restore, and clean shutdown on $([Runtime.InteropServices.RuntimeInformation]::OSDescription)."
 } finally {
   if ($process -and -not $process.HasExited) { Stop-Process -Id $process.Id -Force }
   Remove-Item -LiteralPath $root -Recurse -Force
