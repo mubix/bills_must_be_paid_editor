@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fresh_start",
+    "name": "Boost Coin"
+  },
+  {
+    "id": "coins_interest",
+    "name": "Collection Coin"
+  },
+  {
+    "id": "heads_or_tails",
+    "name": "Double or Nothing"
+  },
+  {
+    "id": "crowd_surge",
+    "name": "Duo Coin"
+  },
+  {
+    "id": "first_impression",
+    "name": "First Swing Coin"
+  },
+  {
+    "id": "mega_hit",
+    "name": "Impact Coin"
+  },
+  {
+    "id": "fumble_fortune",
+    "name": "Lucky Miss Coin"
+  },
+  {
+    "id": "piggy_pinata",
+    "name": "Multiplier Coin"
+  },
+  {
+    "id": "staminaOn10thHit",
+    "name": "Recovery Coin"
+  },
+  {
+    "id": "first_blood",
+    "name": "Triple Coin"
+  }
+]

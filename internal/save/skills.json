@@ -1,0 +1,3389 @@
+[
+  {
+    "id": "frenzy_speed_per_stamina_used",
+    "name": "Speed from Stamina",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_reserves_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "loot_per_destroy",
+    "name": "Loot per Destroy",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "loot_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "bridge_lucky_strike",
+    "name": "Lucky Strike",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_critical_damage_5",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "bridge_attack_speed_drain_reduction",
+    "name": "Efficient Swings",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_rapid_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "ignite_chance_1",
+    "name": "Ignite Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "burn_unlock",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "ignite_chance_2",
+    "name": "Ignite Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "ignite_chance_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "burn_damage_1",
+    "name": "Fire Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "burn_duration_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "burn_damage_2",
+    "name": "Fire Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "burn_damage_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "burn_duration_1",
+    "name": "Fire Duration",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "ignite_chance_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "burn_spread",
+    "name": "Burning Chain",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "ignite_chance_2",
+        "level": 1
+      },
+      {
+        "id": "burn_duration_2",
+        "level": 1
+      },
+      {
+        "id": "burn_damage_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "burn_unlock",
+    "name": "Ignite",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_speed_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "collateral_damage",
+    "name": "Collateral Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_hit_radius",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "crowd_pleaser_1",
+    "name": "More Crowd Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "crowd_pleaser",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "crowd_pleaser",
+    "name": "Crowd Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "damage_per_destroy",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "crushing_force_1",
+    "name": "Shockwave Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_impact_wave_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "crushing_force_2",
+    "name": "Shockwave Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "crushing_force_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_low_stamina_damage",
+    "name": "Low Stamina Damage",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "bridge_low_stamina_loot",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_cost_1",
+    "name": "Grip Strength",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_stamina_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_cost_2",
+    "name": "Mega Grip",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_cost_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_second_wind_stamina",
+    "name": "Second Wind Boost",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_second_wind",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_stamina_recovery_on_destroy",
+    "name": "Restore Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_siphon_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_reserves_1",
+    "name": "More Stamina",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_stamina_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_reserves_2",
+    "name": "More Stamina",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "warm_up",
+        "level": 1
+      },
+      {
+        "id": "frenzy_speed_per_stamina_used",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_second_wind",
+    "name": "Second Wind",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_low_stamina_speed",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_siphon_1",
+    "name": "Restore Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_stamina_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_siphon_2",
+    "name": "Restore Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_siphon_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_stamina_1",
+    "name": "Gym Membership",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_damage_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_stamina_2",
+    "name": "Energy Drink",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_stamina_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_stamina_3",
+    "name": "More Stamina",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_stamina_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_second_wind_boost",
+    "name": "Second Wind Boost",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_second_wind_stamina",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "first_hit_multiplier",
+    "name": "First Hit Multiplier",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_damage_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_capstone",
+    "name": "Bright Start",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_golden_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_double_loot",
+    "name": "Double Loot",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_loot_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_golden",
+    "name": "Glowing Piggies",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_loot_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_golden_2",
+    "name": "More Glowing Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_golden",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_golden_3",
+    "name": "More Glowing Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_golden_chain",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_golden_chain",
+    "name": "Glowing Spread",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_golden_2",
+        "level": 1
+      },
+      {
+        "id": "fortune_midas_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_golden_chain_2",
+    "name": "More Glowing Spread",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_midas_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_golden_chain_3",
+    "name": "More Glowing Spread",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_golden_chain_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_jackpot_1",
+    "name": "Double Loot",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_windfall_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_jackpot_2",
+    "name": "Double Loot",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_jackpot_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_loot_1",
+    "name": "Shake the Couch",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_damage_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_loot_3",
+    "name": "More Loot",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_loot_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_luck_1",
+    "name": "Super Luck",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_luck_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_luck_2",
+    "name": "More Luck",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_luck_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_luck_3",
+    "name": "Born Lucky",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_loot_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_midas_1",
+    "name": "Glowing Bonus",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_golden",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_midas_2",
+    "name": "More Glowing Bonus",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_midas_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_loot_per_piggy_type",
+    "name": "Loot per Piggy Type",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_windfall_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_windfall_1",
+    "name": "More Loot",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_loot_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_windfall_2",
+    "name": "More Loot",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_windfall_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_blitz",
+    "name": "Lightning Strike",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_speed_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_blitz_2",
+    "name": "Lightning Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_blitz_proc",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_blitz_3",
+    "name": "Lightning Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_blitz_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_blitz_chains",
+    "name": "More Lightning Targets",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_blitz_upgrade_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_blitz_damage",
+    "name": "Lightning Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_blitz",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_blitz_proc",
+    "name": "Lightning Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_blitz",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_blitz_upgrade_1",
+    "name": "More Lightning Targets",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_blitz",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_blitz_upgrade_2",
+    "name": "Lightning Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_blitz_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_high_combo_speed",
+    "name": "Combo Speed Bonus",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_fury_2",
+        "level": 1
+      },
+      {
+        "id": "endurance_low_stamina_combo_protection",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_combo",
+    "name": "Combo",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_double_tap",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_combo_damage",
+    "name": "More Combo Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_combo",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_combo_damage_2",
+    "name": "More Combo Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_combo_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "bridge_low_stamina_loot",
+    "name": "Low Stamina Bonus",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_cost_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_double_tap",
+    "name": "Double Hit",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_speed_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_fury_1",
+    "name": "More Combo Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_combo_damage_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_fury_2",
+    "name": "More Combo Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_fury_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_rage_mode",
+    "name": "Rage Mode",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_speed_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_rapid_1",
+    "name": "More Speed",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_speed_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_rapid_2",
+    "name": "More Speed",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "tantrum",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_speed_1",
+    "name": "Caffeine Addiction",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_damage_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_speed_2",
+    "name": "Sugar Rush",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_speed_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_speed_3",
+    "name": "More Speed",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_speed_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fresh_meat",
+    "name": "First Hit Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "collateral_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "first_hit_damage_2",
+    "name": "More First Hit Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_might_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_low_stamina_speed",
+    "name": "Low Stamina Speed",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "bridge_low_stamina_loot",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "coin_rain_growth_4",
+    "name": "More Coins",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "coin_rain_growth_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "coin_rain_growth_5",
+    "name": "More Coins",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "coin_rain_growth_4",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "coin_rain_growth_1",
+    "name": "More Coins",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "jackpotMeter",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "coin_rain_growth_2",
+    "name": "More Coins",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "coin_rain_growth_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "coin_rain_growth_3",
+    "name": "More Coins",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "coin_rain_growth_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "jackpotMeter",
+    "name": "Coin Rain",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_windfall_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "last_stand",
+    "name": "Last Stand",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_low_stamina_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "last_stand_damage_1",
+    "name": "Parting Shot I",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "last_stand",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "last_stand_damage_2",
+    "name": "Last Stand Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "last_stand_damage_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "luck_ritual",
+    "name": "Lucky Crit",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_critical_chance_4",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "luck_seven",
+    "name": "Lucky Seven",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "loot_per_destroy",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "luck_seven_2",
+    "name": "Lucky Seven",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "luck_seven",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "phantom_hand",
+    "name": "Phantom Hand",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "collateral_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "phantom_hand_chance_1",
+    "name": "Phantom Hand Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "phantom_hand",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "phantom_hand_chance_2",
+    "name": "Phantom Hand Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "phantom_hand_chance_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "phantom_hand_chance_3",
+    "name": "Phantom Hand Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "phantom_hand_chance_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "phantom_hand_chance_4",
+    "name": "Phantom Hand Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "phantom_hand_chance_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "phantom_hand_damage_1",
+    "name": "Phantom Hand Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "phantom_hand_chance_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "phantom_hand_damage_2",
+    "name": "Phantom Hand Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "phantom_hand_damage_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "phantom_hand_damage_3",
+    "name": "Phantom Hand Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "phantom_hand_damage_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "phantom_hand_hits_3",
+    "name": "More Targets",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "phantom_hand_chance_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_low_health_damage",
+    "name": "Low HP Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_damage_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "piggy_spawn_amount",
+    "name": "More Piggies",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [],
+    "any": [
+      {
+        "id": "frenzy_speed_1",
+        "level": 1
+      },
+      {
+        "id": "smash_hit_radius",
+        "level": 1
+      }
+    ],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "piggy_spawn_amount_2",
+    "name": "More Piggies",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "piggy_spawn_amount",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "piggy_spawn_amount_3",
+    "name": "More Piggies",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "piggy_spawn_amount_4",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "piggy_spawn_amount_4",
+    "name": "More Piggies",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "piggy_spawn_amount_5",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "piggy_spawn_amount_5",
+    "name": "More Piggies",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "piggy_spawn_amount_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "piggy_spawn_amount_6",
+    "name": "More Piggies",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "piggy_spawn_amount_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rage_speed_1",
+    "name": "Rage Speed",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rage_speed",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rage_duration_1",
+    "name": "Rage Duration",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_rage_mode",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rage_duration_2",
+    "name": "Rage Duration",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rage_duration_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rage_chance_1",
+    "name": "Rage Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_rage_mode",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rage_chance_2",
+    "name": "Rage Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rage_chance_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rage_speed",
+    "name": "Rage Speed",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rage_duration_1",
+        "level": 1
+      },
+      {
+        "id": "rage_chance_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "endurance_low_stamina_combo_protection",
+    "name": "Combo Saver",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_combo_damage_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rockrain_damage",
+    "name": "Rock Rain Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rockrain_unlock",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rockrain_damage_2",
+    "name": "Rock Rain Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rockrain_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rockrain_duration",
+    "name": "Bigger Blast",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rockrain_unlock",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rockrain_duration_2",
+    "name": "Bigger Blast",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rockrain_duration",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rockrain_proc_1",
+    "name": "Rock Rain Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rockrain_unlock",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rockrain_proc_2",
+    "name": "Rock Rain Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rockrain_proc_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rockrain_rocks",
+    "name": "More Rocks",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rockrain_unlock",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rockrain_rocks_2",
+    "name": "More Rocks",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "rockrain_rocks",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "rockrain_unlock",
+    "name": "Rock Rain",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "crowd_pleaser_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "loot_damage",
+    "name": "Loot Bonus Damage",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_windfall_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_brutal_1",
+    "name": "Crit Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_crit_chance",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_brutal_2",
+    "name": "More Crit Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_brutal_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_brutal_3",
+    "name": "Crit Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_low_health_critical_chance",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_crit_chance",
+    "name": "Crit Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "collateral_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_critical_chance_3",
+    "name": "More Crit Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_low_health_critical_chance",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_critical_damage_4",
+    "name": "More Crit Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_brutal_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_critical_damage_5",
+    "name": "More Crit Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_critical_damage_4",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_critical_chance_2",
+    "name": "More Crit Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_brutal_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_critical_chance_4",
+    "name": "More Crit Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_critical_chance_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_low_health_critical_chance",
+    "name": "Low HP Crits",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_brutal_2",
+        "level": 1
+      },
+      {
+        "id": "smash_critical_chance_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_damage_1",
+    "name": "Heavy Handed",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_damage_2",
+    "name": "More Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fresh_meat",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_damage_3",
+    "name": "More Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "first_hit_multiplier",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_hit_radius",
+    "name": "Bigger Hammer",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_damage_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_hit_radius_1",
+    "name": "Bigger Hammer",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_might_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_hit_radius_2",
+    "name": "Bigger Hammer",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_hit_radius_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_hit_radius_4",
+    "name": "More Hit Radius",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "different_piggy_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_impact_wave",
+    "name": "Shockwave",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_might_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_impact_wave_2",
+    "name": "Shockwave Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_impact_wave",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_impact_wave_damage",
+    "name": "Shockwave Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_impact_wave",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_impact_wave_proc",
+    "name": "Shockwave Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_impact_wave_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_impact_wave_upgrade_1",
+    "name": "Shockwave Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_impact_wave_proc",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_might_1",
+    "name": "More Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_hit_radius",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_might_2",
+    "name": "More Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "damage_per_destroy",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_might_3",
+    "name": "More Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "first_hit_damage_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_one_punch",
+    "name": "One Smash",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_might_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_one_punch_2",
+    "name": "One Smash Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_one_punch",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_one_punch_3",
+    "name": "One Smash Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_one_punch_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_shockwave",
+    "name": "Piggy Shockwave",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "different_piggy_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_shockwave_dmg_1",
+    "name": "Piggy Shockwave Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_shockwave",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_shockwave_dmg_2",
+    "name": "Piggy Shockwave Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_shockwave_dmg_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_shockwave_dmg_3",
+    "name": "Piggy Shockwave Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_shockwave_dmg_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_shockwave_proc_1",
+    "name": "Piggy Shockwave Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_shockwave",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_shockwave_proc_2",
+    "name": "Piggy Shockwave Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_shockwave_proc_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_shockwave_proc_3",
+    "name": "Piggy Shockwave Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_shockwave_proc_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_shockwave_radius",
+    "name": "Piggy Shockwave Radius",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_shockwave",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_shockwave_radius_2",
+    "name": "Piggy Shockwave Radius",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_shockwave_radius",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_shockwave_radius_3",
+    "name": "Piggy Shockwave Radius",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_shockwave_radius_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_sweep_2",
+    "name": "Bigger Hammer",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_hit_radius_4",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smite_capstone",
+    "name": "Divine Ray Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smite_proc_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smite_damage_1",
+    "name": "Divine Ray Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smite_unlock",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smite_damage_2",
+    "name": "Divine Ray Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smite_damage_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smite_proc_1",
+    "name": "Divine Ray Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smite_unlock",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smite_radius_1",
+    "name": "Divine Ray Radius",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smite_unlock",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smite_strikes",
+    "name": "Divine Ray Strikes",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smite_unlock",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smite_unlock",
+    "name": "Divine Ray",
+    "max": 1,
+    "type": 1,
+    "group": 0,
+    "all": [
+      {
+        "id": "different_piggy_damage",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "damage_per_destroy",
+    "name": "Damage per Destroy",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_damage_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "spawn_on_death_1",
+    "name": "Respawn Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "piggy_spawn_amount",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "spawn_on_death_2",
+    "name": "Respawn Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "spawn_on_death_5",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "spawn_on_death_3",
+    "name": "Respawn Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "spawn_on_death_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "spawn_on_death_4",
+    "name": "Respawn Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "spawn_on_death_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "spawn_on_death_5",
+    "name": "Respawn Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "spawn_on_death_4",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "tantrum",
+    "name": "Tantrum",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_rapid_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "tantrum_long_fuse",
+    "name": "Tantrum Duration",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "tantrum",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "trickle_spawn",
+    "name": "Timed Spawn",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "piggy_spawn_amount",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "trickle_spawn_1",
+    "name": "Faster Spawns",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "trickle_spawn",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "different_piggy_damage",
+    "name": "Switch Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_hit_radius_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "warm_up",
+    "name": "Stacking Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "endurance_reserves_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_free_loot",
+    "name": "Extra Loot",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_jackpot_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_el_gordo_unlock",
+    "name": "Super Jackpot",
+    "max": 1,
+    "type": 2,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_luck_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_el_gordo_chance_1",
+    "name": "Super Jackpot Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_el_gordo_unlock",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_el_gordo_chance_2",
+    "name": "Super Jackpot Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_el_gordo_chance_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_el_gordo_chance_3",
+    "name": "Super Jackpot Chance",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_el_gordo_chance_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smash_more_damage_2",
+    "name": "More Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smash_might_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_blitz_forked_rays",
+    "name": "More Lightning Rays",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_blitz_chains",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "crushing_force_3",
+    "name": "Shockwave Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "crushing_force_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "crushing_force_4",
+    "name": "Shockwave Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "crushing_force_3",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "frenzy_blitz_upgrade_3",
+    "name": "Lightning Damage",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "frenzy_blitz_upgrade_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_free_loot_amount",
+    "name": "Extra Loot",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_free_loot",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_free_loot_chance",
+    "name": "Extra Loot",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_free_loot",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "fortune_free_loot_bonus",
+    "name": "Extra Loot",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "fortune_free_loot_amount",
+        "level": 1
+      },
+      {
+        "id": "fortune_free_loot_chance",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smite_strikes_1",
+    "name": "More Divine Ray Strikes",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smite_strikes",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smite_radius_2",
+    "name": "Divine Ray Radius",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smite_radius_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "smite_strikes_2",
+    "name": "More Divine Ray Strikes",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "smite_strikes_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "burn_duration_2",
+    "name": "Fire Duration",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "burn_duration_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "piggy_spawn_amount_7",
+    "name": "More Piggies",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "piggy_spawn_amount_6",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "piggy_spawn_amount_8",
+    "name": "More Piggies",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "piggy_spawn_amount_7",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "piggy_spawn_amount_9",
+    "name": "More Piggies",
+    "max": 1,
+    "type": 0,
+    "group": 0,
+    "all": [
+      {
+        "id": "piggy_spawn_amount_8",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_damage_1",
+    "name": "More Damage",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_damage_2",
+    "name": "More Damage",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [
+      {
+        "id": "limit_break_damage_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_damage_3",
+    "name": "More Damage",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [
+      {
+        "id": "limit_break_damage_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_crit_chance_1",
+    "name": "More Crit Chance",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_crit_chance_2",
+    "name": "More Crit Chance",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [
+      {
+        "id": "limit_break_crit_chance_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_crit_chance_3",
+    "name": "More Crit Chance",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [
+      {
+        "id": "limit_break_crit_chance_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_crit_damage_1",
+    "name": "More Crit Damage",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_crit_damage_2",
+    "name": "More Crit Damage",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [
+      {
+        "id": "limit_break_crit_damage_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_crit_damage_3",
+    "name": "More Crit Damage",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [
+      {
+        "id": "limit_break_crit_damage_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_attack_speed_1",
+    "name": "More Speed",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_attack_speed_2",
+    "name": "More Speed",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [
+      {
+        "id": "limit_break_attack_speed_1",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  },
+  {
+    "id": "limit_break_attack_speed_3",
+    "name": "More Speed",
+    "max": 1,
+    "type": 0,
+    "group": 1,
+    "all": [
+      {
+        "id": "limit_break_attack_speed_2",
+        "level": 1
+      }
+    ],
+    "any": [],
+    "legacy": [],
+    "editable": true
+  }
+]

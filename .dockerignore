@@ -1,0 +1,11 @@
+*
+!go.mod
+!Dockerfile
+!cmd/**
+!internal/**
+!scripts/**
+!tests/**
+!README.md
+!LICENSE
+!docs/SAVE_FORMAT.md
+!docs/screenshots/*.png

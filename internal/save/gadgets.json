@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3",
+    "name": "Incense Holder",
+    "cost": 4500
+  },
+  {
+    "id": "1",
+    "name": "Moai",
+    "cost": 145000
+  },
+  {
+    "id": "4",
+    "name": "Clover Pot",
+    "cost": 400
+  },
+  {
+    "id": "5",
+    "name": "Table Spinner",
+    "cost": 210000
+  },
+  {
+    "id": "6",
+    "name": "Piggy Timer",
+    "cost": 2500
+  },
+  {
+    "id": "7",
+    "name": "Mini Slot Machine",
+    "cost": 30000
+  }
+]

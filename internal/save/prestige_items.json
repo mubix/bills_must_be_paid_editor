@@ -1,0 +1,112 @@
+[
+  {
+    "id": "damage_ring",
+    "name": "Damage Ring",
+    "cost": 1
+  },
+  {
+    "id": "stamina_ring",
+    "name": "Stamina Ring",
+    "cost": 4
+  },
+  {
+    "id": "critical_ring",
+    "name": "Crit Ring",
+    "cost": 50
+  },
+  {
+    "id": "loot_ring",
+    "name": "Loot Ring",
+    "cost": 30
+  },
+  {
+    "id": "speed_ring",
+    "name": "Speed Ring",
+    "cost": 4500
+  },
+  {
+    "id": "damage_ring_2",
+    "name": "Damage Ring II",
+    "cost": 200
+  },
+  {
+    "id": "loot_ring_2",
+    "name": "Loot Ring II",
+    "cost": 950
+  },
+  {
+    "id": "damage_ring_3",
+    "name": "Damage Ring III",
+    "cost": 1000
+  },
+  {
+    "id": "stamina_bracelet",
+    "name": "Stamina Bracelet",
+    "cost": 10000
+  },
+  {
+    "id": "loot_bracelet",
+    "name": "Loot Bracelet",
+    "cost": 22000
+  },
+  {
+    "id": "first_hit_shockwave_bracelet",
+    "name": "Shockwave Ring",
+    "cost": 100000
+  },
+  {
+    "id": "first_smash_stamina_ring",
+    "name": "Recovery Ring",
+    "cost": 250
+  },
+  {
+    "id": "early_payment_speed_ring",
+    "name": "Early Speed Ring",
+    "cost": 75
+  },
+  {
+    "id": "bouncing_ball_ring",
+    "name": "Orb Ring",
+    "cost": 30000
+  },
+  {
+    "id": "extra_time_ring",
+    "name": "Early Piggy Ring",
+    "cost": 150
+  },
+  {
+    "id": "early_payment_damage_ring",
+    "name": "Early Smash Ring",
+    "cost": 2500
+  },
+  {
+    "id": "starting_piggies_ring",
+    "name": "Piggy Ring",
+    "cost": 15
+  },
+  {
+    "id": "damage_ring_4",
+    "name": "Impact Ring",
+    "cost": 8500
+  },
+  {
+    "id": "speed_bracelet",
+    "name": "Speed Ring II",
+    "cost": 25000
+  },
+  {
+    "id": "kiss_of_death",
+    "name": "Kiss of Death",
+    "cost": 50000
+  },
+  {
+    "id": "one_hit_double_loot_ring",
+    "name": "Double Loot Ring",
+    "cost": 1000000
+  },
+  {
+    "id": "first_hit_critical_ring",
+    "name": "First Hit Crit Ring",
+    "cost": 175
+  }
+]

@@ -1,0 +1,477 @@
+[
+  {
+    "id": "street_smart_berserk",
+    "name": "Berserk",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_first_smash_berserk",
+    "name": "Berserk Start",
+    "max": 1,
+    "requires": [
+      "street_smart_berserk"
+    ],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_big_swing",
+    "name": "Big Swing",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_loot_per_bill",
+    "name": "Bill Bonus",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_bill_arrival_boost",
+    "name": "Bill Rush",
+    "max": 1,
+    "requires": [],
+    "readOnly": true
+  },
+  {
+    "id": "street_smart_damage_for_stamina_and_critical_chance",
+    "name": "Brute Force",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_cashback",
+    "name": "Cashback",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_nearby_piggy_smash",
+    "name": "Chain Reaction",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_orbs",
+    "name": "Circling Orbs",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_coin_split",
+    "name": "Coin Splitter",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_coin_upgrade",
+    "name": "Coin to Gem",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_crit_coin",
+    "name": "Crit Bonus",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_critical_chance",
+    "name": "Crit Chance",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_crit_spree",
+    "name": "Crit Combo",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_critical_damage",
+    "name": "Crit Damage",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_critical_chance_for_critical_damage",
+    "name": "Crit Frequency",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_critical_damage_for_critical_chance",
+    "name": "Crit Power",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_critical_damage_for_loot",
+    "name": "Critical Damage for Loot",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_critical_gold_coins",
+    "name": "Critical Gold Coins",
+    "max": 1,
+    "requires": [
+      "street_smart_crit_coin"
+    ],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_extra_loan_grace_runs",
+    "name": "Cut Free",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_damage_for_speed",
+    "name": "Damage for Speed",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_debt_damage",
+    "name": "Debt Damage",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_debt_starting_speed",
+    "name": "Debt Rush",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_debt_attack_speed",
+    "name": "Debt Speed",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_frozen_assets",
+    "name": "Deep Freeze",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_low_stamina_criticals",
+    "name": "Desperate Strikes",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_double_critical_hits",
+    "name": "Double Critical Hits",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_early_payment_refund",
+    "name": "Early Payment Refund",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_earthquake",
+    "name": "Earthquake",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_starting_piggies",
+    "name": "Extra Piggies",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_attack_speed",
+    "name": "Faster Swings",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_finisher",
+    "name": "Finisher",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_frozen_stamina",
+    "name": "Frozen Stamina",
+    "max": 1,
+    "requires": [
+      "street_smart_frozen_assets"
+    ],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_bill_grace_period",
+    "name": "Grace Period",
+    "max": 3,
+    "requires": [],
+    "readOnly": true
+  },
+  {
+    "id": "street_smart_loot_for_bigger_bills",
+    "name": "Greedy",
+    "max": 1,
+    "requires": [],
+    "readOnly": true
+  },
+  {
+    "id": "street_smart_damage_for_stamina_drain",
+    "name": "Heavy Swings",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_high_roller",
+    "name": "High Roller",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_house_never_wins",
+    "name": "House Never Wins",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_interest",
+    "name": "Interest Rate",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_king_piggy_stamina",
+    "name": "King Piggy Crit",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_king_piggy_damage",
+    "name": "King Piggy Damage",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_king_piggy_speed",
+    "name": "King Piggy Speed",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_liquidation",
+    "name": "Liquidation",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_loot_for_earlier_bills",
+    "name": "Loot Pressure",
+    "max": 1,
+    "requires": [],
+    "readOnly": true
+  },
+  {
+    "id": "street_smart_loot_for_stamina",
+    "name": "Loot for Stamina",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_lower_loan_interest",
+    "name": "Lower Loan Interest",
+    "max": 2,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_luck",
+    "name": "Lucky Charm",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_lost_bet_luck",
+    "name": "Lucky Loss",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_big_mallet",
+    "name": "Lucky Swing",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_magnet",
+    "name": "Magnet",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_midas_touch",
+    "name": "Midas Touch",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_damage",
+    "name": "More Damage",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_loot",
+    "name": "More Loot",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_stamina",
+    "name": "More Stamina",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_extra_piggy_chance",
+    "name": "Piggy Chance",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_loot_for_damage",
+    "name": "Profit over Power",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_stamina_recovery_bonus",
+    "name": "Recovery Bonus",
+    "max": 3,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_all_in",
+    "name": "Risky Flip",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_speed_for_critical_damage",
+    "name": "Speed for Crit Damage",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_speed_for_damage",
+    "name": "Speed for Damage",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_drain_reduction",
+    "name": "Stamina Efficiency",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_stamina_for_damage",
+    "name": "Stamina for Damage",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_glass_cannon",
+    "name": "Strength Over Stamina",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_table_spikes",
+    "name": "Table Spikes",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_triple_damage_chance",
+    "name": "Triple Damage Chance",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_connoisseur",
+    "name": "Variety Bonus",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  },
+  {
+    "id": "street_smart_wide_swing",
+    "name": "Wide Swing",
+    "max": 1,
+    "requires": [],
+    "readOnly": false
+  }
+]

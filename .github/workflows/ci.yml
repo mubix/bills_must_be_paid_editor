@@ -1,0 +1,122 @@
+name: Check and release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Serialize main runs. An older run also checks the current main commit before publishing.
+concurrency:
+  group: bills-ci-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  GOTOOLCHAIN: local
+
+jobs:
+  go-checks:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.27.4'
+          cache: false
+      - name: Formatting (prints every affected file)
+        run: go run ./cmd/check
+      - run: go vet ./...
+      - run: go test -race -count=1 ./...
+      - name: Native Windows executable smoke test
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./tests/windows-smoke.ps1
+
+  browser:
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.64.1-noble
+      options: --shm-size=1g
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.27.4'
+          cache: false
+      - run: go build -trimpath -o /tmp/bills-editor ./cmd/bills-editor
+      - run: npm ci --prefix tests --ignore-scripts --no-audit --no-fund
+      - name: Release orchestration unit tests
+        run: node --test tests/release.test.cjs
+      - name: Browser acceptance and accessibility
+        env:
+          EDITOR_BIN: /tmp/bills-editor
+          SCREENSHOT_DIR: docs/screenshots
+        run: node tests/browser.mjs
+      - uses: actions/upload-artifact@v7
+        with:
+          name: screenshots
+          path: docs/screenshots/*.png
+          if-no-files-found: error
+
+  packages:
+    needs: [go-checks, browser]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.27.4'
+          cache: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: screenshots
+          path: docs/screenshots
+      - name: Cross-compile and audit Windows ZIPs
+        env:
+          BUILD_ID: ${{ github.sha }}
+        run: go run ./cmd/package -build "$BUILD_ID"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: windows-release
+          path: |
+            dist/bills-editor-windows-amd64.zip
+            dist/bills-editor-windows-arm64.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+
+  latest:
+    needs: [go-checks, browser, packages]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    concurrency:
+      group: bills-publish-latest
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: windows-release
+          path: dist
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            const publish = require('./scripts/release.cjs');
+            await publish({github, context, core});

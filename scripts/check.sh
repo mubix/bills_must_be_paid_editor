@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+go run ./cmd/check
+go vet ./...
+go test -race -count=1 ./...
+go build -trimpath -o /tmp/bills-editor ./cmd/bills-editor
